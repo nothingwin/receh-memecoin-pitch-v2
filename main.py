@@ -2,6 +2,10 @@
 """One-line memecoin pitch entry.
 
 Writes the pitch line to /output/entry.txt.
+
+Revision (mega-loop, 2026-12-08): the entry is now SneezeIncoming
+(ACHOO), which dethroned the previous LeftOnRead (SEEN) line in a
+36-challenger pairwise mega-loop judged on the brief's criteria.
 """
 
 import os
@@ -10,10 +14,10 @@ OUTPUT_PATH = "/output/entry.txt"
 
 
 def build_pitch() -> str:
-    name = "LeftOnRead (SEEN)"
-    supply = "supply is fixed at two blue ticks"
-    hook = "it saw your sell order three hours ago and chose this"
-    return f"{name}: {supply}; {hook}."
+    name = "SneezeIncoming (ACHOO)"
+    setup = "it builds, builds, builds - then vanishes the moment everyone is watching"
+    hook = "99% of its supply is anticipation"
+    return f"{name}: {setup}; {hook}."
 
 
 def main() -> None:
